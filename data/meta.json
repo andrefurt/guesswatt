@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-17T00:00:00.000Z",
-  "sourceUrl": "https://simuladorprecos.erse.pt/Admin/csvs/20261117%20160141%20CSV.zip",
+  "updatedAt": "2026-11-30T00:00:00.000Z",
+  "sourceUrl": "https://simuladorprecos.erse.pt/Admin/csvs/20261130%20092621%20CSV.zip",
   "files": {
     "Precos_ELEGN.csv": {
-      "rows": 15894,
+      "rows": 16140,
       "path": "data/Precos_ELEGN.csv"
     },
     "CondComerciais.csv": {
-      "rows": 863,
+      "rows": 870,
       "path": "data/CondComerciais.csv"
     }
   },
   "build": {
-    "builtAt": "2026-11-23T21:01:47.569Z",
-    "sourceUpdatedAt": "2026-11-17T00:00:00.000Z",
+    "builtAt": "2026-11-30T22:13:34.868Z",
+    "sourceUpdatedAt": "2026-11-30T00:00:00.000Z",
     "sourceDateNote": "ERSE's export date, from the name of the ZIP the downloader fetched",
-    "offersCount": 5980,
+    "offersCount": 6240,
     "rowCounts": {
-      "prices": 15894,
-      "conditions": 863
+      "prices": 16140,
+      "conditions": 870
     },
     "filtersApplied": {
       "fornecimento": "ELE only (excluded GN and DUAL)",
@@ -33,11 +33,12 @@
       "COOP": 33,
       "EDPC": 938,
       "END": 708,
-      "ENIPLENITUDE": 269,
+      "ENIPLENITUDE": 259,
       "EZUENERGIA": 66,
       "GALP": 1493,
       "GOLD": 303,
       "IBD": 429,
+      "IBELECTRA": 270,
       "JAFPLUS": 23,
       "LOGICA": 23,
       "LUZBOA": 132,
@@ -67,19 +68,19 @@
     "promotionFieldHits": [
       {
         "column": "TxTERSE",
-        "hits": 3859
+        "hits": 3871
       },
       {
         "column": "TxTOferta",
-        "hits": 2174
+        "hits": 2183
       },
       {
         "column": "TxTReembolsos",
-        "hits": 1836
+        "hits": 1833
       },
       {
         "column": "TxTFaturacao",
-        "hits": 1279
+        "hits": 1286
       },
       {
         "column": "DetalheOutrosDesc/benefi",
@@ -87,7 +88,7 @@
       },
       {
         "column": "TxTFatura",
-        "hits": 862
+        "hits": 869
       },
       {
         "column": "TxTServicoAdic",
@@ -95,23 +96,23 @@
       },
       {
         "column": "TxTAtualizaPrecos",
-        "hits": 511
-      },
-      {
-        "column": "TxToutrosServicoAdic",
-        "hits": 383
+        "hits": 522
       },
       {
         "column": "NomeProposta",
-        "hits": 380
+        "hits": 382
+      },
+      {
+        "column": "TxToutrosServicoAdic",
+        "hits": 371
       },
       {
         "column": "TxTModalidade",
-        "hits": 344
+        "hits": 351
       },
       {
         "column": "LinkOfertaCom",
-        "hits": 298
+        "hits": 300
       },
       {
         "column": "LinkCondicoesGerais",
