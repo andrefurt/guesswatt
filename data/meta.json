@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-30T00:00:00.000Z",
-  "sourceUrl": "https://simuladorprecos.erse.pt/Admin/csvs/20261130%20092621%20CSV.zip",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "sourceUrl": "https://simuladorprecos.erse.pt/Admin/csvs/20261207%20200444%20CSV.zip",
   "files": {
     "Precos_ELEGN.csv": {
-      "rows": 16140,
+      "rows": 14664,
       "path": "data/Precos_ELEGN.csv"
     },
     "CondComerciais.csv": {
-      "rows": 870,
+      "rows": 770,
       "path": "data/CondComerciais.csv"
     }
   },
   "build": {
-    "builtAt": "2026-11-30T22:13:34.868Z",
-    "sourceUpdatedAt": "2026-11-30T00:00:00.000Z",
+    "builtAt": "2026-12-07T22:39:21.110Z",
+    "sourceUpdatedAt": "2026-12-07T00:00:00.000Z",
     "sourceDateNote": "ERSE's export date, from the name of the ZIP the downloader fetched",
-    "offersCount": 6240,
+    "offersCount": 5264,
     "rowCounts": {
-      "prices": 16140,
-      "conditions": 870
+      "prices": 14664,
+      "conditions": 770
     },
     "filtersApplied": {
       "fornecimento": "ELE only (excluded GN and DUAL)",
@@ -32,13 +32,12 @@
       "AUDAX": 320,
       "COOP": 33,
       "EDPC": 938,
-      "END": 708,
-      "ENIPLENITUDE": 259,
+      "END": 25,
+      "ENIPLENITUDE": 209,
       "EZUENERGIA": 66,
-      "GALP": 1493,
-      "GOLD": 303,
+      "GALP": 1460,
+      "GOLD": 283,
       "IBD": 429,
-      "IBELECTRA": 270,
       "JAFPLUS": 23,
       "LOGICA": 23,
       "LUZBOA": 132,
@@ -48,7 +47,7 @@
       "NOSSAENERGIA": 62,
       "OENEO": 66,
       "PORTULOGOS": 33,
-      "REPSOL": 800,
+      "REPSOL": 880,
       "YESENERGY": 23
     },
     "statistics": {
@@ -57,7 +56,7 @@
         "field": 213,
         "text": 0
       },
-      "promotionsWithMetadataCount": 331,
+      "promotionsWithMetadataCount": 21,
       "promotionsWithKnownActiveStatusCount": 0,
       "promotionsActiveCount": 0,
       "promotionsAppliedCount": 0
@@ -68,63 +67,63 @@
     "promotionFieldHits": [
       {
         "column": "TxTERSE",
-        "hits": 3871
+        "hits": 3357
       },
       {
         "column": "TxTOferta",
-        "hits": 2183
+        "hits": 2016
       },
       {
         "column": "TxTReembolsos",
-        "hits": 1833
+        "hits": 1463
       },
       {
         "column": "TxTFaturacao",
-        "hits": 1286
+        "hits": 1188
       },
       {
         "column": "DetalheOutrosDesc/benefi",
-        "hits": 1186
+        "hits": 858
       },
       {
         "column": "TxTFatura",
-        "hits": 869
+        "hits": 769
       },
       {
         "column": "TxTServicoAdic",
-        "hits": 788
+        "hits": 688
       },
       {
         "column": "TxTAtualizaPrecos",
-        "hits": 522
-      },
-      {
-        "column": "NomeProposta",
-        "hits": 382
-      },
-      {
-        "column": "TxToutrosServicoAdic",
-        "hits": 371
+        "hits": 475
       },
       {
         "column": "TxTModalidade",
-        "hits": 351
+        "hits": 340
+      },
+      {
+        "column": "NomeProposta",
+        "hits": 330
+      },
+      {
+        "column": "TxToutrosServicoAdic",
+        "hits": 221
       },
       {
         "column": "LinkOfertaCom",
-        "hits": 300
+        "hits": 215
       },
       {
         "column": "LinkCondicoesGerais",
-        "hits": 202
-      },
-      {
-        "column": "TxTRestricoesAdic",
-        "hits": 141
+        "hits": 200
       },
       {
         "column": "LinkCOM",
-        "hits": 140
+        "hits": 156
+      },
+      {
+        "column": "TxTFidelização",
+        "hits": 117
       }
     ],
     "samplePromotionSnippets": [
@@ -173,13 +172,13 @@
       {
         "COM": "ALFAENERGIA",
         "COD_Proposta": "ALFAENERGIA_03",
-        "snippet": "Este tarifário é indexado ao mercado e aplicável a clientes BTN Empresasl.O preço com referência aos preços OMIE de Outubro de 2026, supondo CGS= 17,36 €/MWh e",
+        "snippet": "Este tarifário é indexado ao mercado e aplicável a clientes BTN Empresasl.O preço com referência aos preços OMIE de novembro de 2026, com CGS de 17,71 €/MWh e p",
         "columnName": "TxTOferta"
       },
       {
         "COM": "ALFAENERGIA",
         "COD_Proposta": "ALFAENERGIA_04",
-        "snippet": "Este tarifário é indexado ao mercado e aplicável a clientes BTN Empresasl.O preço com referência aos preços OMIE de Outubro de 2026, supondo CGS= 17,36 €/MWh e",
+        "snippet": "Este tarifário é indexado ao mercado e aplicável a clientes BTN Empresasl.O preço com referência aos preços OMIE de novembro de 2026, com CGS de 17,71 €/MWh e p",
         "columnName": "TxTOferta"
       },
       {
@@ -355,7 +354,7 @@
       {
         "COM": "AXPO",
         "COD_Proposta": "AXPO_01",
-        "NomeProposta": "Tarifa Livre Line 12m",
+        "NomeProposta": "Tarifa EASY Line 12m",
         "lockInSource": "field",
         "lockInMonths": 12,
         "snippet": "Para as modalidades de contratação em Preço Fixo, que tenham um período de fidelização nos termos da cláusula 19 do RRC, a denúncia antecipada do Contrato pelo"
@@ -363,6 +362,22 @@
       {
         "COM": "AXPO",
         "COD_Proposta": "AXPO_02",
+        "NomeProposta": "Tarifa EASY Line 100% VERDE 12m",
+        "lockInSource": "field",
+        "lockInMonths": 12,
+        "snippet": "Para as modalidades de contratação em Preço Fixo, que tenham um período de fidelização nos termos da cláusula 19 do RRC, a denúncia antecipada do Contrato pelo"
+      },
+      {
+        "COM": "AXPO",
+        "COD_Proposta": "AXPO_03",
+        "NomeProposta": "Tarifa Livre Line 12m",
+        "lockInSource": "field",
+        "lockInMonths": 12,
+        "snippet": "Para as modalidades de contratação em Preço Fixo, que tenham um período de fidelização nos termos da cláusula 19 do RRC, a denúncia antecipada do Contrato pelo"
+      },
+      {
+        "COM": "AXPO",
+        "COD_Proposta": "AXPO_04",
         "NomeProposta": "Tarifa Livre Line 100% Verde 12m",
         "lockInSource": "field",
         "lockInMonths": 12,
@@ -423,22 +438,6 @@
         "lockInSource": "field",
         "lockInMonths": 12,
         "snippet": "Sim, durante os primeiros 12 meses. A denúncia antecipada do contrato por parte do cliente, neste período, implicará o pagamento de uma compensação equivalente"
-      },
-      {
-        "COM": "IBD",
-        "COD_Proposta": "IBD_44",
-        "NomeProposta": "Mais Negócios Digital - FE e DDC",
-        "lockInSource": "field",
-        "lockInMonths": 12,
-        "snippet": "Sim, durante os primeiros 12 meses. A denúncia antecipada do contrato por parte do cliente, neste período, implicará o pagamento de uma compensação equivalente"
-      },
-      {
-        "COM": "IBD",
-        "COD_Proposta": "IBD_45",
-        "NomeProposta": "Mais Negócios",
-        "lockInSource": "field",
-        "lockInMonths": 12,
-        "snippet": "Sim, durante os primeiros 12 meses. A denúncia antecipada do contrato por parte do cliente, neste período, implicará o pagamento de uma compensação equivalente"
       }
     ],
     "lockInBySource": {
@@ -447,133 +446,133 @@
     },
     "promotionParsedSamples": [
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       },
       {
-        "COM": "END",
-        "COD_Proposta": "END_04",
-        "NomeProposta": "Quero+ Luz + Plano Amigo",
+        "COM": "MEOENERGIA",
+        "COD_Proposta": "MEOENERGIA_02",
+        "NomeProposta": "MEO + MEO Energia FIXA DD FE M4 11.26",
         "sourceColumn": "TxTERSE",
-        "snippet": "O contrato tem uma duração de 12 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/",
+        "snippet": "O contrato tem uma duração de 3 meses. Apresenta condições contratuais que condicionam a subscrição ao público em geral. O valor da fatura inclui um reembolso/d",
         "parsed": {
-          "fixedEuroMonth": 1,
-          "durationMonthsExtracted": null,
-          "durationMonthsApplied": 12,
-          "durationAssumed": true
+          "fixedEuroMonth": 7,
+          "durationMonthsExtracted": 3,
+          "durationMonthsApplied": 3,
+          "durationAssumed": false
         }
       }
     ]
