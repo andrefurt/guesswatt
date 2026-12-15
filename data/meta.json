@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-07T00:00:00.000Z",
-  "sourceUrl": "https://simuladorprecos.erse.pt/Admin/csvs/20261207%20200444%20CSV.zip",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "sourceUrl": "https://simuladorprecos.erse.pt/Admin/csvs/20261211%20155631%20CSV.zip",
   "files": {
     "Precos_ELEGN.csv": {
-      "rows": 14664,
+      "rows": 14730,
       "path": "data/Precos_ELEGN.csv"
     },
     "CondComerciais.csv": {
-      "rows": 770,
+      "rows": 772,
       "path": "data/CondComerciais.csv"
     }
   },
   "build": {
-    "builtAt": "2026-12-07T22:39:21.110Z",
-    "sourceUpdatedAt": "2026-12-07T00:00:00.000Z",
+    "builtAt": "2026-12-15T06:23:45.776Z",
+    "sourceUpdatedAt": "2026-12-11T00:00:00.000Z",
     "sourceDateNote": "ERSE's export date, from the name of the ZIP the downloader fetched",
-    "offersCount": 5264,
+    "offersCount": 5330,
     "rowCounts": {
-      "prices": 14664,
-      "conditions": 770
+      "prices": 14730,
+      "conditions": 772
     },
     "filtersApplied": {
       "fornecimento": "ELE only (excluded GN and DUAL)",
@@ -47,7 +47,7 @@
       "NOSSAENERGIA": 62,
       "OENEO": 66,
       "PORTULOGOS": 33,
-      "REPSOL": 880,
+      "REPSOL": 946,
       "YESENERGY": 23
     },
     "statistics": {
@@ -67,7 +67,7 @@
     "promotionFieldHits": [
       {
         "column": "TxTERSE",
-        "hits": 3357
+        "hits": 3371
       },
       {
         "column": "TxTOferta",
@@ -75,27 +75,27 @@
       },
       {
         "column": "TxTReembolsos",
-        "hits": 1463
+        "hits": 1473
       },
       {
         "column": "TxTFaturacao",
-        "hits": 1188
+        "hits": 1192
       },
       {
         "column": "DetalheOutrosDesc/benefi",
-        "hits": 858
+        "hits": 868
       },
       {
         "column": "TxTFatura",
-        "hits": 769
+        "hits": 771
       },
       {
         "column": "TxTServicoAdic",
-        "hits": 688
+        "hits": 689
       },
       {
         "column": "TxTAtualizaPrecos",
-        "hits": 475
+        "hits": 479
       },
       {
         "column": "TxTModalidade",
@@ -107,7 +107,7 @@
       },
       {
         "column": "TxToutrosServicoAdic",
-        "hits": 221
+        "hits": 224
       },
       {
         "column": "LinkOfertaCom",
@@ -119,7 +119,7 @@
       },
       {
         "column": "LinkCOM",
-        "hits": 156
+        "hits": 158
       },
       {
         "column": "TxTFidelização",
